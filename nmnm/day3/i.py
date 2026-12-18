@@ -1,0 +1,13 @@
+a={10,20,30,40}
+b={30,40,50,60}
+a.add(70)
+print(a)
+a.update([80,90])
+print(a)
+a.remove(20)
+print(a)
+a.add(100)
+a.discard(100)
+print(a)
+c=a.copy()
+print(c.pop())
