@@ -1,0 +1,5 @@
+a=input("enter a sequence")
+b=input("replace")
+c=input("with")
+a=a.replace(b,c)
+print(a) 
