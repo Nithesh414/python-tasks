@@ -7,6 +7,6 @@ for i in range(len(arr2)):
         result.append(arr2[i])
     else:
         result.append(arr2[i])
-print()
+print(result)
 
 
