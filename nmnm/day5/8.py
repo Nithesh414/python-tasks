@@ -1,0 +1,6 @@
+a=[-4,-1,0,3,10]
+res=[]
+for i in a:
+    i=i**2;
+    res.append(i)
+print(sorted(res))
